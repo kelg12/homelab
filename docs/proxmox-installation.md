@@ -15,6 +15,7 @@
 - Configured static IP 192.168.1.50
 - Connected via Ethernet
 - Installed Proxmox VE
+- Updated Proxmox to most recent version with `apt update`, `apt full upgrade -y`
 
 ## Issues Encountered
 
